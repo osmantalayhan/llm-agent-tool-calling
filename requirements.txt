@@ -1,0 +1,6 @@
+requests
+transformers
+torch
+spaces
+gradio
+huggingface-hub<=0.25.2
